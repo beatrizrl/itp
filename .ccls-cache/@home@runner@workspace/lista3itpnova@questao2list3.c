@@ -1,11 +1,42 @@
 #include <stdio.h>
-int main(){
-  for (int i = 0; i < 3; i++) {
-
-    int ent1, ent2,ent3, aux = 0;
-    //Por exemplo, suponha que o skatista pontuou 3, 7 e 2 no primeiro dia, 3, 4 e 4 no segundo e 2, 2, 8 no terceiro. Nesse caso, o score do primeiro dia será 3, do segundo dia será 4 e do terceiro dia será 2. Considerando os scores 3, 4 e 2 obtidos, o score final será 3.
-    for (int i = 0; i < 2; i++) {
-      
+int meio(int x,int y,int z){
+  if (x >= y && y >= z || z >= y && y >= x){
+    return y;
   }
+  if (y >= x && x >= z || z >= x && x >= y){
+    return x;
+  }
+  return z;
+} 
+int main(){
+  int n1, n2,n3, variavel1, variavel2,variavel3,nota_a,nota_b; 
+  scanf("%d %d %d", &n1, &n2, &n3);
+  variavel1 = meio(n1,n2,n3);
+  scanf("%d %d %d", &n1, &n2, &n3);
+  variavel2 = meio(n1,n2,n3);
+  scanf("%d %d %d", &n1, &n2, &n3);
+  variavel3 = meio(n1,n2,n3);
+  nota_a= meio(variavel1,variavel2,variavel3);
+  scanf("%d %d %d", &n1, &n2, &n3);
+  variavel1 = meio(n1,n2,n3);
+  scanf("%d %d %d", &n1, &n2, &n3);
+  variavel2 = meio(n1,n2,n3);
+  scanf("%d %d %d", &n1, &n2, &n3);
+  variavel3 = meio(n1,n2,n3);
+  nota_b = meio(variavel1,variavel2,variavel3);
+  if (nota_a > nota_b){
+    printf ("A");
+  }
+  else if (nota_b > nota_a){
+    printf("B");
+  }
+  else {
+    printf("empate");
+  }
+  
+
+
+
+  
   return 0;
 }

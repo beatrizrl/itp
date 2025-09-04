@@ -7,12 +7,11 @@ int MDC(x,y);
     printf("MDC(%d,%d) = %d", x, y, x);
   }
   else while (y != 0) {
-    do 
       aux = x;
       x = y;
       y = aux % y;
   }
-  break;
-
+printf("MDC(%d , %d) = %d", x, aux, x);
   return 0;
+  
 }
