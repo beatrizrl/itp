@@ -8,12 +8,9 @@ while (aux1 % 2 != 0){
 }  
 int amg(int a, int b, int aux1, int aux2){
  if (a == aux1 && b == aux2){
-   return "S";
+   return 1;
  }
-  return "N";
-}
-  
-  
+  return 0;
 }
 int main(){
  int amg1, amg2;

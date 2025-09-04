@@ -87,9 +87,9 @@ args = "C Program"
 name = "C Program"
 author = "agent"
 
-[[workflows.workflow.tasks]]
-task = "shell.exec"
-args = "gcc -o questao2list3 questao2list3.c && ./questao2list3"
-
 [workflows.workflow.metadata]
 outputType = "console"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "gcc -o quest5list3 quest5list3.c && ./quest5list3"
