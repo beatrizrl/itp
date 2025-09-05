@@ -11,7 +11,7 @@ int meio(int aux1){
 }  
 
 int amg(int a, int b){
-  if (abs(a-meio(b)) <= 2 && (b==meio(a))) {
+  if (abs(a-meio(b)) <= 2 && abs(b-meio(a)) <= 2) {
    return 1;
  }
   return 0;
