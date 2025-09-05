@@ -1,25 +1,35 @@
 #include <stdio.h>
-int meio(int a, int b, int aux1,int aux2){
-while (aux1 % 2 != 0){
-  aux1 = aux1 % 2;
-  aux2 = aux1 + aux2;
-  return aux2;
+#include <stdlib.h>
+int meio(int aux1){
+  int aux2 = 0;
+  for (int i = 1; i <= aux1/2; i++){
+    if (aux1 % i == 0){
+      aux2 = aux2 + i;
+    }
  }
  return aux2; // Return value when loop doesn't execute
 }  
 
-int amg(int a, int b, int aux1, int aux2){
- if (a == aux1 && b == aux2){
+int amg(int a, int b){
+  if (abs(a-meio(b)) <= 2 && (b==meio(a))) {
    return 1;
  }
   return 0;
 }
 
 int main(){
- int amg1, amg2;
+ int amg1, amg2,final1;
   scanf ("%d %d", &amg1, &amg2);
+  final1 = amg(amg1, amg2);
+  printf("%d %d ", amg1, amg2);
+  printf("%d %d ", meio(amg1), meio(amg2));
+  if (final1 == 1){
+    printf("S");
+  }
+  else {
+    printf("N");
+  }
   
-  
-
   return 0;
 }
+
