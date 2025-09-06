@@ -21,8 +21,7 @@ int main(){
  int amg1, amg2,final1;
   scanf ("%d %d", &amg1, &amg2);
   final1 = amg(amg1, amg2);
-  printf("%d %d ", amg1, amg2);
-  printf("%d %d ", meio(amg1), meio(amg2));
+  
   if (final1 == 1){
     printf("S");
   }
