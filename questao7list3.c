@@ -7,8 +7,6 @@ int primo(int n){
    }
  }
    return 1;
-
-  
 }
 int gemeos(int n){
   if (primo(n) == 0 && primo(n+2) == 0)
