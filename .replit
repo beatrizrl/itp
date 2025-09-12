@@ -92,4 +92,4 @@ outputType = "console"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "gcc -o quest5list3 quest5list3.c && ./quest5list3"
+args = "gcc -o lista4ativ4 lista4ativ4.c && ./lista4ativ4"
