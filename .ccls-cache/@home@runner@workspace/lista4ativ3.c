@@ -1,4 +1,6 @@
 #include <stdio.h>
+
+
 int main(){
 
   int tam, valor;
@@ -10,6 +12,7 @@ int main(){
     scanf("%d", &valor);
     vetor[i] = valor;
   }
+  
   
   
 
