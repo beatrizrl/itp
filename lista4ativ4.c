@@ -2,11 +2,15 @@
 int maior(int vet[], int tam){
   int aux = vet[1];
   for (int i = 0; i < tam; i++){
-    if (aux <= vet[i]){
-      aux = vet[i];
-    }
+  if (aux <= vet[i]){
+    aux = vet[i];
   }
-  return aux;
+    return 1;
+    
+  else {
+    return 0;
+  }
+  }
 
 }
 
@@ -14,7 +18,7 @@ int maior(int vet[], int tam){
 int main(){
 
   int valor, tam;
-  scanf("%d", &tam);
+  scanf("%d, &tam");
   int vetor[tam];
 
   for (int i = 0; i < tam; i++){

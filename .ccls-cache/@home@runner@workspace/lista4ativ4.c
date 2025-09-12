@@ -2,8 +2,8 @@
 int maior(int vet[], int tam){
   int aux = vet[1];
   for (int i = 0; i < tam; i++){
-  if (aux <= i){
-    aux = i;
+  if (aux <= vet[i]){
+    aux = vet[i];
   }
     return 1;
     
