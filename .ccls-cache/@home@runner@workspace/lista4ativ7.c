@@ -8,7 +8,7 @@ int main() {
   char nomes[MAX_NOMES][MAX_CARACTERES];
 
   for (int i = 0; i < MAX_NOMES; i++) {
-    scanf("%s", &nomes[i]);
+    scanf("%s", nomes[i]);
   }
 
   return 0;
